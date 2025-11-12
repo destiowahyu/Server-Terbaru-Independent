@@ -1,0 +1,11 @@
+version: '3.3'
+
+services:
+  php:
+    container_name: php-server1
+    build: .
+    volumes:
+      - ./:/var/www/html
+    ports:
+      - 8081:80
+    restart: always
